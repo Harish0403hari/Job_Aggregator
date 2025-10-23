@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Senior Python Developer",
+    "company": "Acme Corp",
+    "location": "Remote",
+    "salary": "$120k",
+    "description": "We are looking for a Senior Python developer to work on our backend services.",
+    "requirements": ["5+ years Python", "FastAPI", "Docker"],
+    "benefits": ["Health insurance", "401k"],
+    "created_at": "2025-10-01T09:00:00",
+    "status": "active"
+  },
+  {
+    "title": "Frontend Engineer",
+    "company": "Beta LLC",
+    "location": "London, UK",
+    "salary": "£70k",
+    "description": "Experienced React developer for product team.",
+    "requirements": ["React", "TypeScript"],
+    "benefits": [],
+    "created_at": "2025-09-25T12:00:00",
+    "status": "active"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Gamma Analytics",
+    "location": "New York, NY",
+    "salary": "$95k",
+    "description": "Work on ML models and data pipelines.",
+    "requirements": ["Python", "pandas", "scikit-learn"],
+    "benefits": ["Stock options"],
+    "created_at": "2025-09-10T08:30:00",
+    "status": "filled"
+  }
+]
